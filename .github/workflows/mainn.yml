@@ -34,3 +34,5 @@ jobs:
         with:
           name: KurdFix-IPA
           path: KurdFix-unsigned.ipa
+      - name: Test workflow
+        run: echo "Workflow started"
